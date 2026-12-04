@@ -1,0 +1,2 @@
+recon/*.py linguist-detectable=true
+enum/*.sh linguist-detectable=true
